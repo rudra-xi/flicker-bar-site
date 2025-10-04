@@ -1,26 +1,146 @@
 @import "tailwindcss";
 
+/**
+ * Defines global CSS variables for fonts and the color palette.
+ * These variables are used throughout the application for consistency.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+	--font-arizonia: "Arizonia", sans-serif;
+	--font-jost: "Jost", sans-serif;
+
+	--color-background: hsl(0, 0%, 10%);
+	--color-text: hsl(0, 0%, 96%);
+	--color-accent-gold: hsl(46, 65%, 52%);
+	--color-accent-wine: hsl(6, 63%, 46%);
 }
 
+/**
+ * Exposes CSS variables to the Tailwind CSS theme.
+ * This allows using them with Tailwind's utility classes.
+ */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+	--font-arizonia: var(--font-arizonia);
+	--font-jost: var(--font-jost);
+
+	--color-background: var(--color-background);
+	--color-text: var(--color-text);
+	--color-accent-gold: var(--color-accent-gold);
+	--color-accent-wine: var(--color-accent-wine);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/**
+ * Sets the base styles for the HTML body.
+ * This includes background, text color, and default font.
+ */
+html body {
+	scroll-behavior: smooth;
+	background: var(--color-background);
+	color: var(--color-text);
+	font-family: var(--font-jost);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom Scrollbar Styles*/
+::-webkit-scrollbar {
+	width: 5px;
+}
+::-webkit-scrollbar-thumb {
+	background: linear-gradient(0deg, var(--color-accent-gold), var(--color-accent-wine));
+	border-radius: 20px;
+}
+::-webkit-scrollbar-button {
+	display: none;
+}
+
+/**
+ * Defines custom utility classes for common layout patterns.
+ * These are used for centering and alignment.
+ */
+@utility flex-center {
+	@apply flex justify-center items-center;
+}
+@utility col-center {
+	/* Flex column center */
+	@apply flex flex-col justify-center items-center;
+}
+@utility flex-between {
+	@apply flex items-center justify-between;
+}
+@utility base-transition {
+	/* Base transition styles */
+	@apply transition duration-300 ease-in;
+}
+
+/**~~> Navigation bar styles */
+nav {
+	@apply flex flex-col md:flex-row lg:flex-row items-center justify-between px-0 md:px-10 lg:px-10 py-3 fixed top-0 left-0 z-50 w-full;
+}
+@utility nav-links {
+	@apply flex items-center justify-center space-x-5;
+}
+
+/**
+ * Defines responsive padding utilities for pages and sections.
+ * Ensures consistent spacing across different screen sizes.
+ */
+@utility page-padding {
+	@apply pt-40 pb-10 px-10 md:pt-40 md:pb-10 md:px-15 lg:pt-35 lg:pb-10 lg:px-20;
+}
+@utility section-padding {
+	/* Section top padding */
+	@apply pt-10 md:pt-10 lg:pt-30;
+}
+
+/**
+ * Defines custom typography utilities for various heading levels.
+ */
+@utility hero-heading {
+	@apply text-9xl md:text-[228px] lg:text-[234px] font-arizonia text-center;
+}
+@utility page-heading {
+	@apply text-6xl md:text-8xl lg:text-9xl font-arizonia text-center;
+}
+@utility sub-heading {
+	@apply text-2xl md:text-4xl lg:text-5xl font-bold;
+}
+@utility sub-sequent {
+	@apply text-xl md:text-3xl lg:text-4xl font-medium;
+}
+
+@utility section-heading {
+	@apply text-4xl md:text-4xl lg:text-5xl  font-bold;
+}
+@utility menu-heading {
+	@apply text-2xl md:text-2xl lg:text-3xl font-bold;
+}
+
+@utility paragraph {
+	@apply text-sm md:text-base lg:text-base;
+}
+
+/**
+ * A utility to hide elements on smaller screens
+ * and show them on large screens.
+ */
+@utility sm-hide {
+	@apply hidden md:hidden lg:block;
+}
+
+/**
+ * A flexible, dotted line separator for UI elements.
+ */
+@utility dot-separator {
+	@apply flex-grow border-t border-dotted border-text/50 mx-3 group-hover:border-accent-wine transition-colors;
+}
+
+@layer base {
+	/* Remove number input spinners */
+	input[type="number"]::-webkit-outer-spin-button,
+	input[type="number"]::-webkit-inner-spin-button {
+		-webkit-appearance: none;
+		margin: 0;
+	}
+	input[type="number"] {
+		-moz-appearance: textfield;
+		appearance: textfield;
+	}
 }
