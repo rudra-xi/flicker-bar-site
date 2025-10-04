@@ -6,7 +6,7 @@ Welcome to the official website for **_Flicker Bar_**. This project is a modern 
 
 ![Flicker Bar Homepage Preview](public/preview.jpeg)
 
-**Live Demo:** [flicker-bar](https://flicker-bar.example.com)
+**Live Demo:** [flicker-bar](https://flicker-bar-site.vercel.app/)
 
 ---
 
