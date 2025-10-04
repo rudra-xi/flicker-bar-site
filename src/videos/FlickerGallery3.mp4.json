@@ -1,0 +1,23 @@
+{
+  "status": "ready",
+  "originalFilePath": "src\\videos\\FlickerGallery3.mp4",
+  "provider": "mux",
+  "providerMetadata": {
+    "mux": {
+      "uploadId": "hp5hvR6r01urdx4ouv6G02WN62pd6rZclp27s5fS5b9v8",
+      "assetId": "7H52k40149SwbYZE53jtFqElm9BxDRLmjar3OoZNdRI8",
+      "playbackId": "wJ7G55Hle5gwmFHLEMoTwqMOXIdXUOlyXnU5zDX02HO8"
+    }
+  },
+  "createdAt": 1758275634719,
+  "updatedAt": 1758275679624,
+  "size": 4887075,
+  "sources": [
+    {
+      "src": "https://stream.mux.com/wJ7G55Hle5gwmFHLEMoTwqMOXIdXUOlyXnU5zDX02HO8.m3u8",
+      "type": "application/x-mpegURL"
+    }
+  ],
+  "poster": "https://image.mux.com/wJ7G55Hle5gwmFHLEMoTwqMOXIdXUOlyXnU5zDX02HO8/thumbnail.webp",
+  "blurDataURL": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQAgCdASoJABAAAQAcJbACdLoAhnIgmCb9jvJfgAD+9f9ZX/3dboDTQYzd5fq443ji0GLQ63gDbMN/qvWR7H3fGIz3zZf3/VV/2gf9XSSkmrof1qf5hBvaD8mDY6GAYw/UwU9ymEF44l8GV/+YrC/3Eo7w+XSveaHtROnlyoZ2u/0cv/JoYhSH/jAfd65KkYfkwLecltewAA=="
+}

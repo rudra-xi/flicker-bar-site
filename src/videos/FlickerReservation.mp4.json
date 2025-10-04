@@ -1,0 +1,23 @@
+{
+  "status": "ready",
+  "originalFilePath": "src\\videos\\FlickerReservation.mp4",
+  "provider": "mux",
+  "providerMetadata": {
+    "mux": {
+      "uploadId": "kOD00Kgiw02JgNRyLcJQqYQkNbshAdP4Ko0200gN3q2O01to",
+      "assetId": "01opb4zMDC201Vuo3tJSyGQCuKsX01WjgcrCCOnQK2ZfSk",
+      "playbackId": "8FKxJx8TmmDnrsYyVYnm0001DGEUMPxjW2uTqjn00mcwpo"
+    }
+  },
+  "createdAt": 1758798349484,
+  "updatedAt": 1758798685767,
+  "size": 6026209,
+  "sources": [
+    {
+      "src": "https://stream.mux.com/8FKxJx8TmmDnrsYyVYnm0001DGEUMPxjW2uTqjn00mcwpo.m3u8",
+      "type": "application/x-mpegURL"
+    }
+  ],
+  "poster": "https://image.mux.com/8FKxJx8TmmDnrsYyVYnm0001DGEUMPxjW2uTqjn00mcwpo/thumbnail.webp",
+  "blurDataURL": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwAgCdASoQAAkAAQAcJagCdDBJyGVSA3V7DFGAAP7+Ln3/faH/iYnrKIgarDjTTXGPFEaqJkBgV4b28sJS1Dfj/oPVod9el+a/1/+feuY1H/2TL58u7tsj9dVwOH6vtT7qo6dPTihCt0Fvmgj+Yr/P3y+7B0DQHrn85DNn4mB3VPlRROqCP/M608Ls/nGMdqMIA1kOwAA="
+}

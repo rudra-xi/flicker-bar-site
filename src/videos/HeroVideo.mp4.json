@@ -1,0 +1,23 @@
+{
+  "status": "ready",
+  "originalFilePath": "src\\videos\\HeroVideo.mp4",
+  "provider": "mux",
+  "providerMetadata": {
+    "mux": {
+      "uploadId": "fQq02vtwXUVDhjYp5MIklH79GszN9rBodXmdoesq02LqQ",
+      "assetId": "3ekMd2xfnTk7velHI7LQ2HHWx02M011D26myz5VacZxww",
+      "playbackId": "WRtXujYAszfzVG8TsN02pum1aYNje5jvUYDAO9yjgHVQ"
+    }
+  },
+  "createdAt": 1757872225082,
+  "updatedAt": 1757872240043,
+  "size": 13788392,
+  "sources": [
+    {
+      "src": "https://stream.mux.com/WRtXujYAszfzVG8TsN02pum1aYNje5jvUYDAO9yjgHVQ.m3u8",
+      "type": "application/x-mpegURL"
+    }
+  ],
+  "poster": "https://image.mux.com/WRtXujYAszfzVG8TsN02pum1aYNje5jvUYDAO9yjgHVQ/thumbnail.webp",
+  "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAkAAQAcJZQCdDBAASUBzw4AAP7/dKS9mFasrDryX7f+6KBYPP18eTby0f4GtHh817UXdBwjjqMxInVRB1ruDVaiA/dGvWHPmWVZ8uzGAAAA"
+}

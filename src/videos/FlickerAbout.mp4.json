@@ -1,0 +1,23 @@
+{
+  "status": "ready",
+  "originalFilePath": "src\\videos\\FlickerAbout.mp4",
+  "provider": "mux",
+  "providerMetadata": {
+    "mux": {
+      "uploadId": "3cJS01DSalZK9HFq8vEso600Y88LQois7p6DTjthcNM7Q",
+      "assetId": "x4j5piSKQQDGqfDL01keJRCvqP021S6KyOb0201KsbUMY9I",
+      "playbackId": "f01LTB2DUoz6En1mwr00tlezuzo71bQ1L027UuU7EEy2Po"
+    }
+  },
+  "createdAt": 1758205719766,
+  "updatedAt": 1758205805020,
+  "size": 5239899,
+  "sources": [
+    {
+      "src": "https://stream.mux.com/f01LTB2DUoz6En1mwr00tlezuzo71bQ1L027UuU7EEy2Po.m3u8",
+      "type": "application/x-mpegURL"
+    }
+  ],
+  "poster": "https://image.mux.com/f01LTB2DUoz6En1mwr00tlezuzo71bQ1L027UuU7EEy2Po/thumbnail.webp",
+  "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQAgCdASoJABAAAQAcJagCdLoAAmvt3xawAP740Zr00oTD5ZW0hnz4ugcdy343zj4JL2C1OFaEQ06Bcv0oau/ET1UZGWN5D+JH/CELuiLhJMSGeOgfYl+arhMHItv/wxGY0/K1p7xKPYPpUf3YPMFQ2nDa8ETY1CXAAA=="
+}
